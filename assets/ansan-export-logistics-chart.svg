@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 345" role="img">
+<title>수출 플러스 지원단에 접수된 기업 애로 유형</title>
+<rect width="620" height="345" rx="12" fill="#edf3ef"/>
+<g fill="#153b33" font-family="sans-serif" font-size="20">
+<text x="28" y="30">금융</text>
+<rect x="28" y="40" width="452.00" height="16" rx="3" fill="#287865"/>
+<text x="489.00" y="55">199</text>
+<text x="28" y="93">제도·통상</text>
+<rect x="28" y="103" width="204.42" height="16" rx="3" fill="#287865"/>
+<text x="241.42" y="118">90</text>
+<text x="28" y="156">인증</text>
+<rect x="28" y="166" width="156.72" height="16" rx="3" fill="#287865"/>
+<text x="193.72" y="181">69</text>
+<text x="28" y="219">마케팅</text>
+<rect x="28" y="229" width="131.74" height="16" rx="3" fill="#287865"/>
+<text x="168.74" y="244">58</text>
+<text x="28" y="282">물류·통관</text>
+<rect x="28" y="292" width="90.85" height="16" rx="3" fill="#287865"/>
+<text x="127.85" y="307">40</text>
+</g></svg>
