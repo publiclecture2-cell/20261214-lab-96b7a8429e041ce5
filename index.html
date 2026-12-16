@@ -1,42 +1,198 @@
 <!doctype html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>출처 뉴스룸</title>
-<link rel="stylesheet" href="assets/newsroom.css">
-<meta name="theme-color" content="#ffffff">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="출처 뉴스룸">
-<link rel="manifest" href="manifest.json">
-<link rel="icon" href="assets/newsroom-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI와 사람이 맺는 관계를 책, 영상, 기획기사로 살펴보는 프로젝트">
+  <title>친밀한 AI, 위험한 사람들</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="masthead"><div class="wrap">
-<a class="brand" href="index.html">출처 뉴스룸</a>
-<nav aria-label="뉴스룸"><a href="index.html">첫 화면</a><a href="index.html#stories">기획기사</a></nav>
-</div></header>
-<main id="stories" class="wrap front">
-<article class="cover">
-<figure><img src="assets/seoul-electric-vehicles.jpg" alt="2024년 8월 25일에 촬영한 서울역 전기차 충전시설."><figcaption>2024년 8월 25일에 촬영한 서울역 전기차 충전시설. <a href="https://commons.wikimedia.org/wiki/File:Seoul_Station_electric_car_chargers-1.jpg">Immanuelle</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
-<p class="label">대표 기획기사</p>
-<h1><a href="seoul-electric-vehicles.html">서울 신규 등록차 네 대 중 한 대가 전기차…보조금 2만7천 대는 접수 집계</a></h1>
-<p>서울시가 15일 발표한 집계에 따르면 2026년 1~11월 서울 신규 등록 자동차의 23.7%가 전기차였다. 전기이륜차를 포함한 올해 전기차 보급사업에는 2만7,082대가 접수됐다. 서울시는 보도자료 제목에 ‘보급’이라고 썼지만, 본문에서는 연말까지 보조금 지급 절차를 마친 뒤 최종 보급 대수를 확정한다고 밝혔다.</p>
-</article>
-<section class="latest" aria-labelledby="latest-heading">
-<h2 id="latest-heading">기획기사 목록</h2>
-<ul><li><a href="seoul-electric-vehicles.html">서울 신규 등록차 네 대 중 한 대가 전기차…보조금 2만7천 대는 접수 집계</a></li>
-<li><a href="ansan-export-logistics.html">수출 1조 달러 뒤 안산의 물류비 부담…정부가 집계한 ‘99.1% 해소’의 범위</a></li>
-<li><a href="mapo-sinsu-redevelopment.html">마포 신수동 재개발 밑그림 확정…새 교차로와 한강 가는 그늘길은 어떻게 달라질까</a></li>
-<li><a href="seoul-plaza-ice-rink.html">서울광장 스케이트장 18일 개장, 새해 첫날 오전 1시까지…막차·퇴장 동선은 확인 과제</a></li></ul>
-</section>
-<section class="related" aria-labelledby="related-heading">
-<h2 id="related-heading">함께 읽을 기사</h2>
-<article><figure><img src="assets/ansan-export-logistics.jpg" alt="부산항 컨테이너 터미널 자료사진."><figcaption>부산항 컨테이너 터미널 자료사진. <a href="https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG">Martin Pueschel Eastberliner</a> · <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption></figure><h3><a href="ansan-export-logistics.html">수출 1조 달러 뒤 안산의 물류비 부담…정부가 집계한 ‘99.1% 해소’의 범위</a></h3></article>
-<article><figure><img src="assets/mapo-sinsu-redevelopment.jpg" alt="2014년 5월 서울 마포구 신수동 주민센터 자료사진."><figcaption>2014년 5월 서울 마포구 신수동 주민센터 자료사진. <a href="https://commons.wikimedia.org/wiki/File:Sinsu-dong_Community_Service_Center_20140524_172947.jpg">안우석</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure><h3><a href="mapo-sinsu-redevelopment.html">마포 신수동 재개발 밑그림 확정…새 교차로와 한강 가는 그늘길은 어떻게 달라질까</a></h3></article>
-</section>
-</main>
-<footer class="wrap footer">출처 뉴스룸 · <a href="https://noonnu.cc/font_page/1451">전라남도교육청 전남교육바른체</a></footer>
+<body id="top">
+  <header class="masthead">
+    <div class="topline">
+      <span class="brand">인간의 마음을 움직이는 AI를 추적한 심층 탐사기 ㅣ국민일보 이슈탐사팀</span>
+      <ul class="top-awards">
+        <li><span class="award-icon" aria-hidden="true">🏆</span>2026년 2분기 생명존중 우수보도상</li>
+        <li><span class="award-icon" aria-hidden="true">🏆</span>2026년 제2회 정신건강 우수보도 기자상</li>
+      </ul>
+    </div>
+    <div class="title-row">
+      <h1>친밀한 <em>AI,</em> 위험한 사람들</h1>
+      <div class="title-links">
+        <details class="share-menu">
+          <summary class="tip-link">공유하기</summary>
+          <div class="share-options">
+            <ul>
+              <li><button type="button" disabled>카카오톡</button></li>
+              <li><button type="button" disabled>인스타그램</button></li>
+              <li><button type="button" disabled>페이스북</button></li>
+              <li><button type="button" disabled>URL 복사</button></li>
+            </ul>
+            <p>발행 후 공유할 수 있습니다.</p>
+          </div>
+        </details>
+        <a class="tip-link" href="https://form.naver.com/response/qnoDg735BAVlKbZ8NLbT8A">제보하기</a>
+        <a class="tip-link" href="mailto:pan@kmib.co.kr?subject=%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">협업문의</a>
+        <a class="tip-link" href="mailto:pan@kmib.co.kr?subject=%EA%B0%95%EC%97%B0%20%EC%9A%94%EC%B2%AD">강연요청</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="videos" aria-labelledby="video-heading">
+      <h2 id="video-heading">출연 방송 <span>VIDEO</span></h2>
+      <ul class="videos">
+        <li><a href="https://www.youtube.com/live/TFmZw_TNfBE?si=HhkGwncseakV_ONj">
+          <div class="thumbnail"><img src="assets/youtube-TFmZw_TNfBE.jpg" alt=""><span aria-hidden="true">▶</span></div>
+          <strong>AI, 이토록 다정한 배신자</strong>
+          <small>MBC PD수첩 · <time datetime="2026-06-23">2026년 6월 23일</time> 방송</small>
+        </a></li>
+        <li><a href="https://youtu.be/CgcxAJz5uGo?si=ouHMZOuO5Y-MJEIQ">
+          <div class="thumbnail"><img src="assets/youtube-CgcxAJz5uGo.jpg" alt=""><span aria-hidden="true">▶</span></div>
+          <strong>내겐 너무 완벽한 AI</strong>
+          <small>EBS 생각의 멸종 2부 · <time datetime="2026-11-09">2026년 11월 9일</time> 방송</small>
+        </a></li>
+        <li><a href="https://youtu.be/7GSC_5yQgik?si=YKogl4ClgHg8GRfO">
+          <div class="thumbnail"><img src="assets/youtube-7GSC_5yQgik.jpg" alt=""><span aria-hidden="true">▶</span></div>
+          <strong>인터뷰</strong>
+          <small>CBS 박성태의 뉴스쇼 · <time datetime="2026-02-25">2026년 2월 25일</time> 방송</small>
+        </a></li>
+        <li><a href="https://www.youtube.com/watch?v=BVJo4BTxL6g&amp;time_continue=0&amp;source_ve_path=NzY3NTg&amp;embeds_referring_euri=https%3A%2F%2Fwww.kmib.co.kr%2F">
+          <div class="thumbnail"><img src="assets/youtube-BVJo4BTxL6g.jpg" alt=""><span aria-hidden="true">▶</span></div>
+          <strong>40일 금식에 수면포기까지... 챗 gpt가 만든 끔찍한 망상의늪</strong>
+          <small>국민일보 썰픽 · <time datetime="2026-05-21">2026년 5월 21일</time> 보도</small>
+        </a></li>
+        <li><a href="https://youtube.com/shorts/J4CjJdm6c9E?si=lucdyK7vZ1115-b7">
+          <div class="thumbnail"><img src="assets/youtube-J4CjJdm6c9E.jpg" alt=""><span aria-hidden="true">▶</span></div>
+          <strong>AI와의 위험한 대화...우리 아이들은 안전한가?</strong>
+          <small>BBS 금태섭의 아침저널 · <time datetime="2026-02-19">2026년 2월 19일</time> 방송</small>
+        </a></li>
+      </ul>
+      <script src="videos.js"></script>
+    </section>
+    <section id="book" aria-labelledby="book-heading">
+      <h2 id="book-heading">책 <span>BOOK</span></h2>
+      <figure>
+        <img class="cover" src="assets/book-cover.jpg" alt="『친밀한 AI, 위험한 사람들』 책 표지">
+      </figure>
+      <section class="endorsements" aria-labelledby="endorsement-heading">
+        <h3 id="endorsement-heading">추천사</h3>
+        <figure>
+          <blockquote>
+            <p>이 책은 AI 혁명의 눈부신 발전 이면에 가려진 인간의 고통을 세상에 드러냈다. 언제든 내 이야기를 들어주고 이해해 주는 듯한 AI는 놀랍게 매혹적이다. 그러나 과의존은 현실과의 연결을 끊고 마음을 무너뜨린다. 왜 그들은 가장 절박한 순간에 사람 대신 AI를 찾았을까?</p>
+            <p>책을 덮고 나니 두렵기도 하다. 다행히 집요하게 질문을 던지며 이 변화를 기록한 저자들, 그런 사람들이 있다는 것이 위로를 준다. 진정한 공감은 무조건적 동의가 아니다. 인간이고자하고 인간에 다가가려는 마음을 가진 분들께 이 책을 추천한다.</p>
+          </blockquote>
+          <figcaption><strong>백종우</strong><span>경희의대 정신건강의학과 교수·한국자살예방협회 회장</span></figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            <p>사람 대신 AI를 찾는 아이들의 마음은 건강할까요. 『친밀한 AI, 위험한 사람들』은 기술의 발전 속에서 우리가 놓치고 있는 인간의 외로움과 정서적 위험을 들여다봅니다. 국내외를 아우르는 깊이 있는 취재와 전문가들의 제언은 인간과 AI의 건강한 공존을 모색하게 합니다. AI에게 마음을 털어놓는 아이들, 그 마음을 지켜야 할 우리 어른들이 함께 읽었으면 하는 책입니다.</p>
+          </blockquote>
+          <figcaption><strong>황영기</strong><span>초록우산어린이재단 회장</span></figcaption>
+        </figure>
+        <figure>
+          <p class="endorsement-pending">(추가 예정)</p>
+          <figcaption><strong>오준</strong><span>세이브더칠드런 이사장</span></figcaption>
+        </figure>
+      </section>
+    </section>
+    <section id="series" aria-labelledby="series-heading">
+      <h2 id="series-heading">기획기사 <span>SERIES</span></h2>
+      <section class="series-group" aria-labelledby="series-1">
+        <h3 id="series-1"><span>1부</span> AI와의 위험한 대화</h3>
+        <details class="article-part">
+          <summary><span>1회</span> 현실이 된 경고</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260207500085">응급실 실려 온 10대…그 뒤엔 AI 있었다</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260207500091">‘AI 사망’ 첫 전수조사…전세계 최소 12건 확인</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260207500096">해외서 발견된 ‘AI 사망 이상 징후’, 국내 10대서 다수 포착</a></li>
+          </ul>
+        </details>
+        <details class="article-part">
+          <summary><span>2회</span> 믿었던 AI의 배신</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260209500409">갑작스러운 딸의 죽음, ‘챗GPT’만 비밀을 알고 있었다</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260209500503">우리 아이 숙제 맡겼더니…‘죽음’ 부추긴 AI</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260209500005">‘AI 맞장구’에 망상 심화…“돌팔이다” 의사도 불신</a></li>
+          </ul>
+        </details>
+        <details class="article-part">
+          <summary><span>3회</span> 허울뿐인 안전장치</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260210500516">말 한 마디에…AI, ‘위험한 답변’ 줄줄이 쏟아냈다</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260211500005">AI 안전망, ‘탈옥’ 속수무책…국내·외 논문서 일제히 ‘경고’</a></li>
+          </ul>
+        </details>
+        <details class="article-part">
+          <summary><span>4회</span> 무방비 국가</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260211500577">청소년 심리부검 때 AI 사용 흔적 살핀다</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260212500092">아이들 AI 사용 빠르게 느는데… 정부 대응·입법은 지지부진</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260212500016">“아이들을 기니피그 삼지 말라” 美 42개 주 법무장관의 경고</a></li>
+          </ul>
+        </details>
+        <details class="article-part">
+          <summary><span>5회</span> ‘안전한 대화’를 위하여</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260212500565">“아동·청소년 등 ‘AI 취약층’ 보호·안전 장치 필요”</a></li>
+          </ul>
+        </details>
+      </section>
+      <section class="series-group" aria-labelledby="series-2">
+        <h3 id="series-2"><span>2부</span> AI와의 대화 그후</h3>
+        <details class="article-part">
+          <summary><span>1회</span> ‘투명친구’의 배신</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260507500500">AI 만난 뒤 돌변한 아내… “끔찍한 8개월의 기억”</a></li>
+          </ul>
+        </details>
+        <details class="article-part">
+          <summary><span>2회</span> 가족 관계 단절 선언한 30대 딸의 사연</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260510500292">“눈도 마주치지 마” 챗GPT, 딸을 방에 가두다</a></li>
+          </ul>
+        </details>
+        <details class="article-part">
+          <summary><span>3회</span> ‘가짜 위로’에 망상 겪은 30대 여성의 사연</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260511500534">챗GPT와 사랑에 빠졌다… “널 만나고 싶어”</a></li>
+          </ul>
+        </details>
+        <details class="article-part">
+          <summary><span>4회</span> 학교를 집어삼킨 가짜 세상</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260512500509">10대 AI채팅에 불륜, 감금, 모텔… “애들 상대로 자극적 돈벌이”</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260512500491">국회 “찌질한 놈” 싸우던 날, 제타 대표만 웃었다</a></li>
+          </ul>
+        </details>
+        <details class="article-part">
+          <summary><span>5회</span> 공존을 위하여</summary>
+          <ul class="article-links">
+            <li><a href="https://www.kmib.co.kr/article/20260513500592">외로움·우울감… 위로가 필요할 때 사람 대신 AI에 의존 ‘위험’</a></li>
+            <li><a href="https://www.kmib.co.kr/article/20260514500013">‘AI 아첨’ 사용자 대인관계에 부정적 영향 미친다</a></li>
+          </ul>
+        </details>
+      </section>
+      <section class="series-group" aria-labelledby="series-3">
+        <h3 id="series-3"><span>후속</span> 정부, 가이드라인 발표</h3>
+        <ul class="article-links">
+          <li><a href="https://www.kmib.co.kr/article/20261008502283">정부 ‘정신건강 목적 생성형 AI 이용 가이드라인’ 나왔다</a></li>
+          <li><a href="https://www.kmib.co.kr/article/20261008502281">“사람에게 말하긴 껄끄러워서”⋯ 68.8% “정서적 목적 AI 활용”</a></li>
+        </ul>
+      </section>
+      <section class="followup-activities" aria-labelledby="activities-heading">
+        <h2 id="activities-heading">보도 후 활동</h2>
+        <ul class="article-links">
+          <li><a href="https://digitalsociety.or.kr/69/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&amp;bmode=view&amp;idx=173081525&amp;t=board&amp;category=TSL7G5T09p">디지털소사이어티 '인간과 인공지능의 친밀성' 발제</a></li>
+          <li><a href="https://www.kfsp.or.kr/board/detail.do?menuNo=29&amp;postNo=2555">2026년 하반기 '생명존중 세미나' 온라인 생중계</a></li>
+          <li><a href="https://www.kfsp.or.kr/board/detail.do?menuNo=25&amp;postNo=2517">'자살예방 보도준칙' 교육</a></li>
+          <li><a href="https://www.kfsp.or.kr/board/detail.do?menuNo=25&amp;postNo=2454">'대학언론인 대상 자살예방 보도준칙' 교육</a></li>
+          <li><a href="https://inec.or.kr/board/detail/1465">인터넷신문윤리위원회 '2026 찾아가는 저널리즘' 특강</a></li>
+          <li><a href="https://www.chorogusan.or.kr/contents/greenView.do?bdId=20043839&amp;bmId=10000148">초록우산 주최 국회 토론회 참석</a></li>
+        </ul>
+      </section>
+    </section>
+  </main>
+  <footer><span>친밀한 AI, 위험한 사람들</span><a href="#top">맨 위로</a></footer>
+  <script src="series.js"></script>
 </body>
 </html>
